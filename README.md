@@ -15,7 +15,7 @@ All audio is processed locally. Nothing is uploaded anywhere.
 ## Features
 
 - Real-time presets: `deep`, `bright`, `female`, `female-soft`, `anonymous`,
-  `hacker`, `hacker-max`, `radio`, `robot`
+  `hacker`, `hacker-max`, `hacker-glitch`, `hacker-cipher`, `radio`, `robot`
 - Works with any app that lets you select a microphone (Firefox/Chromium,
   Discord, Zoom, Teams, etc.)
 - External microphone selection: USB, Bluetooth headsets, 3.5 mm headsets
@@ -215,6 +215,8 @@ pactl set-default-source <your-real-source-name>
 | `anonymous` | lower, darker, band-limited voice |
 | `hacker` | deep, gritty, slightly robotic masked voice |
 | `hacker-max` | deeper and heavier version of `hacker` |
+| `hacker-glitch` | `hacker` plus flanger/phaser/echo glitches |
+| `hacker-cipher` | heavier glitch + tremolo scrambler effect |
 | `radio` | narrow telephone/radio band |
 | `robot` | pitch drop + overdrive + tremolo + chorus + reverb |
 
@@ -224,7 +226,13 @@ These are DSP effects, not voice cloning.
 
 Preview files are in `samples/`: `original.wav`, `deep.wav`, `bright.wav`,
 `female.wav`, `female-soft.wav`, `anonymous.wav`, `hacker.wav`,
-`hacker-max.wav`, `radio.wav`, `robot.wav`.
+`hacker-max.wav`, `hacker-glitch.wav`, `hacker-cipher.wav`, `radio.wav`,
+`robot.wav`.
+
+`hacker-cipher` is a **sound effect** that makes speech sound scrambled. It is
+not cryptographic encryption, and it cannot add end-to-end encryption to an
+arbitrary call app. Use an app with built-in end-to-end encryption for secure
+calls.
 They are generated from a synthetic eSpeak voice for comparison.
 
 ## External / headset microphones
