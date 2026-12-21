@@ -97,7 +97,7 @@ app. This repository does not include those versions.
 On Debian/Ubuntu/Kali:
 
 ```bash
-git clone https://github.com/<your-username>/voice-changer.git
+git clone https://github.com/gHOST0644/voice-changer.git
 cd voice-changer
 ./setup.sh
 ```
@@ -342,7 +342,7 @@ root). A normal system-package install does not need it.
 This directory is ready to be pushed:
 
 ```bash
-git remote add origin https://github.com/<your-username>/voice-changer.git
+git remote add origin https://github.com/gHOST0644/voice-changer.git
 git push -u origin main
 ```
 
