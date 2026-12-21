@@ -15,7 +15,7 @@ All audio is processed locally. Nothing is uploaded anywhere.
 ## Features
 
 - Real-time presets: `deep`, `bright`, `female`, `female-soft`, `anonymous`,
-  `radio`, `robot`
+  `hacker`, `hacker-max`, `radio`, `robot`
 - Works with any app that lets you select a microphone (Firefox/Chromium,
   Discord, Zoom, Teams, etc.)
 - External microphone selection: USB, Bluetooth headsets, 3.5 mm headsets
@@ -213,6 +213,8 @@ pactl set-default-source <your-real-source-name>
 | `female` | higher pitch + brighter, thinner voice |
 | `female-soft` | gentler higher-pitch version |
 | `anonymous` | lower, darker, band-limited voice |
+| `hacker` | deep, gritty, slightly robotic masked voice |
+| `hacker-max` | deeper and heavier version of `hacker` |
 | `radio` | narrow telephone/radio band |
 | `robot` | pitch drop + overdrive + tremolo + chorus + reverb |
 
@@ -221,7 +223,8 @@ Edit `presets.conf` to add your own. Each line is
 These are DSP effects, not voice cloning.
 
 Preview files are in `samples/`: `original.wav`, `deep.wav`, `bright.wav`,
-`female.wav`, `female-soft.wav`, `anonymous.wav`, `radio.wav`, `robot.wav`.
+`female.wav`, `female-soft.wav`, `anonymous.wav`, `hacker.wav`,
+`hacker-max.wav`, `radio.wav`, `robot.wav`.
 They are generated from a synthetic eSpeak voice for comparison.
 
 ## External / headset microphones
