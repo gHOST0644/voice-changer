@@ -337,22 +337,6 @@ The optional `.tools/` directory is not included. If present, the scripts use
 it before system tools (handy for a Debian/Kali user-space install with no
 root). A normal system-package install does not need it.
 
-## Publishing to GitHub
-
-This directory is ready to be pushed:
-
-```bash
-git remote add origin https://github.com/gHOST0644/voice-changer.git
-git push -u origin main
-```
-
-If you created the GitHub repository with a README already, pull first or use
-`git push --force-with-lease` only if you are sure the remote is empty.
-To share with friends without GitHub, compress the directory:
-
-```bash
-tar -czf voice-changer.tar.gz voice-changer/
-```
 
 ## License
 
